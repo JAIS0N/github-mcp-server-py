@@ -3,6 +3,7 @@
 ## GitHub MCP Server
  
 A local Model Context Protocol (MCP) server that connects to the GitHub API and exposes simple tools for Claude Desktop (or any MCP client). It can fetch GitHub user information, list repository files recursively, read file contents, and create issues and pull requests.
+
  
 ## What This Server Can Do
  
